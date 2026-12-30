@@ -30,7 +30,7 @@ article.post-view__article .article__content blockquote {
 article.post-view__article .article__content .gutter {
   width: 3em;
   text-align: center;
-  background: #f8f8f8;
+  background: #fffade;
   border-right: 1px solid $color-light-gray !important;
 }
 article.post-view__article .article__content code.hljs {
